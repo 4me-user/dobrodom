@@ -8,8 +8,8 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-1 mb-4">
-              <span className="font-heading text-2xl font-bold text-foreground">DOBRO</span>
-              <span className="font-heading text-2xl font-bold text-primary">DOM</span>
+              <span className="font-heading text-2xl font-bold text-foreground">DobroDom</span>
+              <span className="font-heading text-2xl font-bold text-primary">RS</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Pretvaramo prostore u mesta u kojima želite da živite. 
