@@ -56,7 +56,7 @@ const Footer = () => {
 
         <div className="border-t border-border pt-6 text-center">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Dobrodom. Sva prava zadržana. Beograd, Srbija.
+            © {new Date().getFullYear()} DobroDomRS. Sva prava zadržana. Beograd, Srbija.
           </p>
         </div>
       </div>
