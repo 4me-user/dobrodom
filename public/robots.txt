@@ -13,5 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-# Добавьте эту строку в самый низ
 Sitemap: https://dobrodom.rs/sitemap.xml
