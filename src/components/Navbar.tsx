@@ -32,8 +32,8 @@ const Navbar = () => {
       <div className="container-narrow flex items-center justify-between px-4 md:px-8 py-4">
         {/* Logo */}
         <a href="#hero" className="flex items-center gap-1">
-          <span className="font-heading text-2xl font-bold text-foreground">DOBRO</span>
-          <span className="font-heading text-2xl font-bold text-primary">DOM</span>
+          <span className="font-heading text-2xl font-bold text-foreground">DobroDom</span>
+          <span className="font-heading text-2xl font-bold text-primary">RS</span>
         </a>
 
         {/* Desktop nav */}
