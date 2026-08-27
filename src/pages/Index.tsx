@@ -14,14 +14,19 @@ const Index = () => {
   const { t, i18n } = useTranslation();
 
   const changeLanguage = (lng: string) => {
-    i18n.changeLanguage(lng);
+    if (i18n && typeof i18n.changeLanguage === 'function') {
+      i18n.changeLanguage(lng);
+    }
   };
+
+  // Безопасное получение текущего языка
+  const currentLang = i18n && i18n.language ? i18n.language : 'ru';
 
   // Данные для фоновой ИИ-разметки каждой услуги
   const schemaServices = [
-    { name: t('cosmetic') || 'Cosmetic', price: "150", url: "https://dobrodom.rs" },
-    { name: t('capital') || 'Capital', price: "400", url: "https://dobrodom.rs" },
-    { name: t('bathroom') || 'Bathroom', price: "2500", url: "https://dobrodom.rs" }
+    { name: 'Cosmetic Renovation', price: "150", url: "https://dobrodom.rs" },
+    { name: 'Capital Renovation', price: "400", url: "https://dobrodom.rs" },
+    { name: 'Bathroom Renovation', price: "2500", url: "https://dobrodom.rs" }
   ];
 
   return (
@@ -30,74 +35,73 @@ const Index = () => {
       <HeroSection />
       <ServicesSection />
 
-      {/* Новая ИИ-секция цен и переключения языков */}
-      <section id="pricing" className="max-w-4xl mx-auto px-4 py-16 font-sans">
-        {/* Кнопки переключения языков на чистом инлайн-CSS для защиты от багов Lovable */}
-        <div className="flex justify-end gap-2 mb-8">
-          {['ru', 'sr', 'en'].map((lang) => (
-            <button
-              key={lang}
-              onClick={() => changeLanguage(lang)}
-              style={{
-                padding: '8px 16px',
-                fontSize: '14px',
-                fontWeight: '600',
-                borderRadius: '8px',
-                border: '1px solid #e5e7eb',
-                cursor: 'pointer',
-                transition: 'all 0.2s',
-                backgroundColor: i18n.language === lang ? '#1e40af' : '#ffffff',
-                color: i18n.language === lang ? '#ffffff' : '#374151',
-              }}
-            >
-              {lang.toUpperCase()}
-            </button>
-          ))}
+      {/* Безопасная ИИ-секция цен и переключения языков */}
+      <section id="pricing" style={{ maxWidth: '896px', margin: '0 auto', padding: '64px 16px', fontFamily: 'sans-serif' }}>
+        
+        {/* Простые HTML-кнопки переключения языков без сложных зависимостей */}
+        <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '8px', marginBottom: '32px' }}>
+          <button onClick={() => changeLanguage('ru')} style={{ padding: '8px 16px', fontSize: '14px', fontWeight: '600', borderRadius: '8px', border: '1px solid #e5e7eb', cursor: 'pointer', backgroundColor: currentLang === 'ru' ? '#1e40af' : '#ffffff', color: currentLang === 'ru' ? '#ffffff' : '#374151' }}>RU</button>
+          <button onClick={() => changeLanguage('sr')} style={{ padding: '8px 16px', fontSize: '14px', fontWeight: '600', borderRadius: '8px', border: '1px solid #e5e7eb', cursor: 'pointer', backgroundColor: currentLang === 'sr' ? '#1e40af' : '#ffffff', color: currentLang === 'sr' ? '#ffffff' : '#374151' }}>SR</button>
+          <button onClick={() => changeLanguage('en')} style={{ padding: '8px 16px', fontSize: '14px', fontWeight: '600', borderRadius: '8px', border: '1px solid #e5e7eb', cursor: 'pointer', backgroundColor: currentLang === 'en' ? '#1e40af' : '#ffffff', color: currentLang === 'en' ? '#ffffff' : '#374151' }}>EN</button>
         </div>
 
-        <h2 className="text-3xl font-bold text-gray-900 tracking-tight mb-2">
-          {t('title') || 'Cene renoviranja'}
+        <h2 style={{ fontSize: '30px', fontWeight: '700', color: '#111827', marginBottom: '8px' }}>
+          {currentLang === 'ru' ? 'Цены на ремонт' : currentLang === 'sr' ? 'Cene renoviranja' : 'Renovation Prices'}
         </h2>
-        <p className="text-gray-500 mb-8">
-          {t('subtitle') || 'Kvalitet, rokovi, pouzdanost'}
+        <p style={{ color: '#6b7280', marginBottom: '32px' }}>
+          {currentLang === 'ru' ? 'Качество, сроки, надежность' : currentLang === 'sr' ? 'Kvalitet, rokovi, pouzdanost' : 'Quality, deadlines, reliability'}
         </p>
 
-        {/* Семантическая HTML-таблица цен для ИИ-ботов и клиентов */}
-        <div className="overflow-x-auto bg-white rounded-xl shadow-sm border border-gray-100">
-          <table className="w-full text-left border-collapse">
+        {/* Чистая семантическая HTML-таблица цен для ИИ-ботов и клиентов */}
+        <div style={{ overflowX: 'auto', backgroundColor: '#ffffff', borderRadius: '12px', border: '1px solid #f3f4f6', boxShadow: '0 1px 3px 0 rgba(0, 0, 0, 0.1)' }}>
+          <table style={{ width: '100%', textAlgin: 'left', borderCollapse: 'collapse' }}>
             <thead>
-              <tr className="bg-gray-50 border-b border-gray-200">
-                <th className="p-4 text-sm font-semibold text-gray-600">{t('service') || 'Usluga'}</th>
-                <th className="p-4 text-sm font-semibold text-gray-600">{t('price') || 'Cena'}</th>
-                <th className="p-4 text-sm font-semibold text-gray-600">{t('timeline') || 'Rokovi'}</th>
+              <tr style={{ backgroundColor: '#f9fafb', borderBottom: '1px solid #e5e7eb' }}>
+                <th style={{ padding: '16px', fontSize: '14px', fontWeight: '600', color: '#4b5563', textAlign: 'left' }}>
+                  {currentLang === 'ru' ? 'Услуга' : currentLang === 'sr' ? 'Usluga' : 'Service'}
+                </th>
+                <th style={{ padding: '16px', fontSize: '14px', fontWeight: '600', color: '#4b5563', textAlign: 'left' }}>
+                  {currentLang === 'ru' ? 'Цена' : currentLang === 'sr' ? 'Cena' : 'Price'}
+                </th>
+                <th style={{ padding: '16px', fontSize: '14px', fontWeight: '600', color: '#4b5563', textAlign: 'left' }}>
+                  {currentLang === 'ru' ? 'Сроки' : currentLang === 'sr' ? 'Rokovi' : 'Timeline'}
+                </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-100 text-gray-700">
-              <tr className="hover:bg-gray-50/50 transition-colors">
-                <td className="p-4 font-medium text-gray-900">{t('cosmetic') || 'Osvežavanje stana'}</td>
-                <td className="p-4">{t('from') || 'od'} €150 / m²</td>
-                <td className="p-4">{t('from') || 'od'} 5 {t('days') || 'dana'}</td>
+            <tbody style={{ color: '#374151' }}>
+              <tr style={{ borderBottom: '1px solid #f3f4f6' }}>
+                <td style={{ padding: '16px', fontWeight: '500', color: '#111827' }}>
+                  {currentLang === 'ru' ? 'Косметический ремонт' : currentLang === 'sr' ? 'Osvežavanje stana (Kozmetičko)' : 'Cosmetic renovation'}
+                </td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от' : currentLang === 'sr' ? 'od' : 'from'} €150 / m²</td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от 5 дней' : currentLang === 'sr' ? 'od 5 dana' : 'from 5 days'}</td>
               </tr>
-              <tr className="hover:bg-gray-50/50 transition-colors">
-                <td className="p-4 font-medium text-gray-900">{t('capital') || 'Kompletno renoviranje'} ({t('underKey') || 'ključ u ruke'})</td>
-                <td className="p-4">{t('from') || 'od'} €400 / m²</td>
-                <td className="p-4">{t('from') || 'od'} 20 {t('days') || 'dana'}</td>
+              <tr style={{ borderBottom: '1px solid #f3f4f6' }}>
+                <td style={{ padding: '16px', fontWeight: '500', color: '#111827' }}>
+                  {currentLang === 'ru' ? 'Капитальный ремонт' : currentLang === 'sr' ? 'Kompletno renoviranje' : 'Capital renovation'} ({currentLang === 'ru' ? 'под ключ' : currentLang === 'sr' ? 'ključ u ruke' : 'turnkey'})
+                </td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от' : currentLang === 'sr' ? 'od' : 'from'} €400 / m²</td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от 20 дней' : currentLang === 'sr' ? 'od 20 dana' : 'from 20 days'}</td>
               </tr>
-              <tr className="hover:bg-gray-50/50 transition-colors">
-                <td className="p-4 font-medium text-gray-900">{t('bathroom') || 'Renoviranje kupatila'}</td>
-                <td className="p-4">{t('from') || 'od'} €2500</td>
-                <td className="p-4">{t('from') || 'od'} 7 {t('days') || 'dana'}</td>
+              <tr style={{ borderBottom: '1px solid #f3f4f6' }}>
+                <td style={{ padding: '16px', fontWeight: '500', color: '#111827' }}>
+                  {currentLang === 'ru' ? 'Ремонт ванной комнаты' : currentLang === 'sr' ? 'Renoviranje kupatila' : 'Bathroom renovation'}
+                </td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от' : currentLang === 'sr' ? 'od' : 'from'} €2500</td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от 7 дней' : currentLang === 'sr' ? 'od 7 dana' : 'from 7 days'}</td>
               </tr>
-              <tr className="hover:bg-gray-50/50 transition-colors">
-                <td className="p-4 font-medium text-gray-900">{t('tiling') || 'Postavljanje keramike'}</td>
-                <td className="p-4">{t('from') || 'od'} €25 / m²</td>
-                <td className="p-4">—</td>
+              <tr style={{ borderBottom: '1px solid #f3f4f6' }}>
+                <td style={{ padding: '16px', fontWeight: '500', color: '#111827' }}>
+                  {currentLang === 'ru' ? 'Укладка плитки' : currentLang === 'sr' ? 'Postavljanje keramike' : 'Tiling / Ceramic work'}
+                </td>
+                <td style={{ padding: '16px' }}>{currentLang === 'ru' ? 'от' : currentLang === 'sr' ? 'od' : 'from'} €25 / m²</td>
+                <td style={{ padding: '16px' }}>—</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        {/* Скрытая инлайн-разметка Schema.org, генерируемая для ИИ на лету */}
+        {/* Скрытая инлайн-разметка Schema.org, генерируемая для ИИ */}
         {schemaServices.map((service, index) => (
           <script key={index} type="application/ld+json">
             {JSON.stringify({
