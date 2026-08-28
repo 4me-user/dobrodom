@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "We transform spaces into places where you",
+    "titleHighlight": "want to live",
+    "subtitle": "Complete service in one place: design, demolition and construction, plumbing and electrical, ceramics and parquet, plastering and painting. We work on a turnkey basis with respect for deadlines and warranty on all work.",
+    "cta1": "Start Project",
+    "cta2": "Our Works",
+    "scroll": "Scroll"
+  },
+  "services": {
+    "title": "Our Key",
+    "titleHighlight": "Services",
+    "subtitle": "We specialize in complete apartment renovations, bathrooms, kitchens and commercial spaces. We manage each project from concept to move-in.",
+    "service1": {
+      "title": "Bathrooms and Kitchens",
+      "description": "Replacement of installations, waterproofing, tile laying and sanitary ware with precise finishing. Complete reconstruction from foundation to final details.",
+      "details": ["Waterproofing", "Ceramic work", "Installation replacement", "Sanitary installation"]
+    },
+    "service2": {
+      "title": "Turnkey Renovation",
+      "description": "Design, demolition, construction, installations, ceramics, floors and finishing in one organization. From idea to move-in.",
+      "details": ["Design", "Demolition and construction", "All installations", "Finishing work"]
+    },
+    "service3": {
+      "title": "Electrical and Plumbing",
+      "description": "Complete reconstruction of distribution boxes, fuses, lighting and plumbing with testing and warranty on completed work.",
+      "details": ["Electrical installations", "Plumbing installations", "Heating", "System testing"]
+    },
+    "service4": {
+      "title": "Finishing Work",
+      "description": "Precise flooring and tile installation, wall preparation, plastering and painting without mess and dust. Decorative techniques as desired.",
+      "details": ["Plastering and painting", "Parquet installation", "Decorative techniques", "Professional cleaning"]
+    }
+  },
+  "about": {
+    "title": "We adapt spaces.",
+    "titleHighlight": "We increase the value",
+    "titleHighlight2": "of life and property.",
+    "subtitle": "DobroDom was born from the idea that work should be done with quality, cleanliness and on time. We treat each adaptation as if we're working in our own home. Client recommendations are most important to us.",
+    "stats": {
+      "stat1": "Completed projects",
+      "stat2": "Happy clients",
+      "stat3": "Years of experience",
+      "stat4": "Active teams"
+    },
+    "features": {
+      "feature1": "Warranty and quality",
+      "feature1Text": "Warranty on work and installed materials. We only work with verified suppliers and use high-quality materials.",
+      "feature2": "Plan and deadlines",
+      "feature2Text": "Detailed phase plan and realistic completion date. Weekly reports and photo documentation of work progress.",
+      "feature3": "Clean work",
+      "feature3Text": "Apartment protection before start, debris removal and professional cleaning after work completion.",
+      "feature4": "Team of professionals",
+      "feature4Text": "We have assembled a team of craftsmen and engineers with years of experience to provide a reliable process and clear results."
+    }
+  },
+  "process": {
+    "title": "How We",
+    "titleHighlight": "Work",
+    "subtitle": "Transparent offers, agreed deadlines, constant communication and clean construction site.",
+    "step1": {
+      "number": "01",
+      "title": "Consultation",
+      "description": "Site visit, space inspection and discussion about your wishes. Free assessment and consultation."
+    },
+    "step2": {
+      "number": "02",
+      "title": "Offer and plan",
+      "description": "Detailed offer with clear prices, work plan by phases and realistic completion date. No hidden costs."
+    },
+    "step3": {
+      "number": "03",
+      "title": "Work execution",
+      "description": "Professional craftsmen execute work according to plan. Weekly reports and photo documentation. Space protection."
+    },
+    "step4": {
+      "number": "04",
+      "title": "Key handover",
+      "description": "Final cleaning, testing of all installations and handover of renovated space. Warranty on completed work."
+    }
+  },
+  "gallery": {
+    "title": "Our",
+    "titleHighlight": "Works",
+    "subtitle": "See examples of our completed projects — from complete apartment renovations to bathroom and kitchen renovations."
+  },
+  "testimonials": {
+    "title": "What Clients",
+    "titleHighlight": "Say"
+  },
+  "contact": {
+    "title": "Fastest Way to",
+    "titleHighlight": "Offer",
+    "subtitle": "Send us a description of the work or a sketch of the space. We respond immediately.",
+    "contactInfo": "Contact Us",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "benefits": "What you get:",
+    "benefit1": "Free on-site assessment",
+    "benefit2": "Detailed offer within 24 hours",
+    "benefit3": "Transparent prices without hidden costs",
+    "benefit4": "Warranty on all completed work",
+    "benefit5": "Respect for agreed deadlines",
+    "form": {
+      "name": "Name and Surname",
+      "namePlaceholder": "Your name",
+      "email": "E-mail",
+      "emailPlaceholder": "your@email.com",
+      "message": "Project description and square footage",
+      "messagePlaceholder": "Describe what you want to renovate, square footage and any special requirements...",
+      "submit": "Send message"
+    }
+  },
+  "footer": {
+    "brand": "Transform spaces into places to live. Complete renovation of apartments, bathrooms, kitchens and commercial spaces.",
+    "services": "Services",
+    "service1": "Turnkey renovation",
+    "service2": "Bathrooms and kitchens",
+    "service3": "Electrical and plumbing",
+    "service4": "Finishing work",
+    "contact": "Contact",
+    "copyright": "© 2026 DobroDom RS. All rights reserved."
+  }
+}
