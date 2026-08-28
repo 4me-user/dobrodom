@@ -1,5 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import gallery1 from "@/assets/gallery-1.jpg";
 import gallery2 from "@/assets/gallery-2.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
@@ -7,19 +8,20 @@ import gallery4 from "@/assets/gallery-4.jpg";
 import serviceBathroom from "@/assets/service-bathroom.jpg";
 import serviceKitchen from "@/assets/service-kitchen.jpg";
 
-const images = [
-  { src: gallery1, alt: "Renovirana dnevna soba", category: "Stanovi" },
-  { src: gallery2, alt: "Luksuzno kupatilo", category: "Kupatila" },
-  { src: gallery3, alt: "Moderna kuhinja", category: "Kuhinje" },
-  { src: gallery4, alt: "Elegantna spavaća soba", category: "Stanovi" },
-  { src: serviceBathroom, alt: "Svetlo kupatilo", category: "Kupatila" },
-  { src: serviceKitchen, alt: "Bela kuhinja", category: "Kuhinje" },
-];
-
 const GallerySection = () => {
+  const { t } = useTranslation();
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [selected, setSelected] = useState<string | null>(null);
+
+  const images = [
+    { src: gallery1, alt: "Renovirana dnevna soba", category: "Stanovi" },
+    { src: gallery2, alt: "Luksuzno kupatilo", category: "Kupatila" },
+    { src: gallery3, alt: "Moderna kuhinja", category: "Kuhinje" },
+    { src: gallery4, alt: "Elegantna spavaća soba", category: "Stanovi" },
+    { src: serviceBathroom, alt: "Svetlo kupatilo", category: "Kupatila" },
+    { src: serviceKitchen, alt: "Bela kuhinja", category: "Kuhinje" },
+  ];
 
   return (
     <section id="radovi" className="section-padding bg-secondary">
@@ -32,10 +34,10 @@ const GallerySection = () => {
         >
           <div className="divider-accent mx-auto mb-4" />
           <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-            Naši <span className="text-gradient">Radovi</span>
+            {t('gallery.title')} <span className="text-gradient">{t('gallery.titleHighlight')}</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Pogledajte primere naših završenih projekata — od kompletnih adaptacija stanova do renoviranja kupatila i kuhinja.
+            {t('gallery.subtitle')}
           </p>
         </motion.div>
 
@@ -63,24 +65,6 @@ const GallerySection = () => {
           ))}
         </div>
       </div>
-
-      {/* Lightbox */}
-      {selected && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          className="fixed inset-0 z-50 bg-background/95 flex items-center justify-center p-4 cursor-pointer"
-          onClick={() => setSelected(null)}
-        >
-          <motion.img
-            initial={{ scale: 0.8 }}
-            animate={{ scale: 1 }}
-            src={selected}
-            alt="Uvećana slika"
-            className="max-w-full max-h-[90vh] rounded-lg object-contain"
-          />
-        </motion.div>
-      )}
     </section>
   );
 };

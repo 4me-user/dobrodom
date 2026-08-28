@@ -1,36 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Shield, Clock, Sparkles, Users } from "lucide-react";
-
-const stats = [
-  { value: 150, suffix: "+", label: "Završenih objekata" },
-  { value: 200, suffix: "+", label: "Srećnih klijenata" },
-  { value: 8, suffix: "", label: "Godina iskustva" },
-  { value: 5, suffix: "", label: "Aktivnih timova" },
-];
-
-const features = [
-  {
-    icon: Shield,
-    title: "Garancija i kvalitet",
-    text: "Garancija na radove i ugrađeni materijal. Radimo samo sa proverenim dobavljačima i koristimo visokokvalitetne materijale.",
-  },
-  {
-    icon: Clock,
-    title: "Plan i rokovi",
-    text: "Detaljan plan faza i realan rok završetka. Nedeljni izveštaji i foto-dokumentacija toka radova.",
-  },
-  {
-    icon: Sparkles,
-    title: "Čist rad",
-    text: "Zaštita stana pre početka, odvoz šuta i završno profesionalno čišćenje prostora nakon radova.",
-  },
-  {
-    icon: Users,
-    title: "Tim profesionalaca",
-    text: "Okupili smo tim majstora i inženjera sa dugogodišnjim iskustvom kako bismo ponudili pouzdan proces i jasan rezultat.",
-  },
-];
 
 const Counter = ({ target, suffix }: { target: number; suffix: string }) => {
   const [count, setCount] = useState(0);
@@ -58,8 +29,39 @@ const Counter = ({ target, suffix }: { target: number; suffix: string }) => {
 };
 
 const AboutSection = () => {
+  const { t } = useTranslation();
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
+
+  const stats = [
+    { value: 150, suffix: "+", label: t('about.stats.stat1') },
+    { value: 200, suffix: "+", label: t('about.stats.stat2') },
+    { value: 8, suffix: "", label: t('about.stats.stat3') },
+    { value: 5, suffix: "", label: t('about.stats.stat4') },
+  ];
+
+  const features = [
+    {
+      icon: Shield,
+      title: t('about.features.feature1'),
+      text: t('about.features.feature1Text'),
+    },
+    {
+      icon: Clock,
+      title: t('about.features.feature2'),
+      text: t('about.features.feature2Text'),
+    },
+    {
+      icon: Sparkles,
+      title: t('about.features.feature3'),
+      text: t('about.features.feature3Text'),
+    },
+    {
+      icon: Users,
+      title: t('about.features.feature4'),
+      text: t('about.features.feature4Text'),
+    },
+  ];
 
   return (
     <section id="o-nama" className="section-padding bg-secondary">
@@ -73,13 +75,11 @@ const AboutSection = () => {
         >
           <div className="divider-accent mx-auto mb-4" />
           <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-6">
-            Adaptiramo prostore.{" "}
-            <span className="text-gradient">Podižemo vrednost</span> života i nekretnine.
+            {t('about.title')}{" "}
+            <span className="text-gradient">{t('about.titleHighlight')}</span> {t('about.titleHighlight2')}
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed">
-            Dobrodom je nastao iz ideje da se radovi izvedu kvalitetno, čisto i na vreme. 
-            Svaku adaptaciju tretiramo kao da radimo u sopstvenom domu. 
-            Preporuke klijenata su nam najvažnije.
+            {t('about.subtitle')}
           </p>
         </motion.div>
 

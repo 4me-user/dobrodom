@@ -1,6 +1,9 @@
+import { useTranslation } from "react-i18next";
 import { Phone, Mail, MessageCircle, Send } from "lucide-react";
 
 const Footer = () => {
+  const { t } = useTranslation();
+
   return (
     <footer className="bg-background border-t border-border">
       <div className="container-narrow px-4 md:px-8 py-12">
@@ -12,25 +15,24 @@ const Footer = () => {
               <span className="font-heading text-2xl font-bold text-primary">RS</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Pretvaramo prostore u mesta u kojima želite da živite. 
-              Kompletna adaptacija stanova, kupatila, kuhinja i lokala.
+              {t('footer.brand')}
             </p>
           </div>
 
           {/* Links */}
           <div>
-            <h4 className="font-heading font-bold text-foreground mb-4">Usluge</h4>
+            <h4 className="font-heading font-bold text-foreground mb-4">{t('footer.services')}</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#usluge" className="hover:text-primary transition-colors">Adaptacija ključ u ruke</a></li>
-              <li><a href="#usluge" className="hover:text-primary transition-colors">Kupatila i kuhinje</a></li>
-              <li><a href="#usluge" className="hover:text-primary transition-colors">Elektrika i vodovod</a></li>
-              <li><a href="#usluge" className="hover:text-primary transition-colors">Završni radovi</a></li>
+              <li><a href="#usluge" className="hover:text-primary transition-colors">{t('footer.service1')}</a></li>
+              <li><a href="#usluge" className="hover:text-primary transition-colors">{t('footer.service2')}</a></li>
+              <li><a href="#usluge" className="hover:text-primary transition-colors">{t('footer.service3')}</a></li>
+              <li><a href="#usluge" className="hover:text-primary transition-colors">{t('footer.service4')}</a></li>
             </ul>
           </div>
 
           {/* Contact */}
           <div>
-            <h4 className="font-heading font-bold text-foreground mb-4">Kontakt</h4>
+            <h4 className="font-heading font-bold text-foreground mb-4">{t('footer.contact')}</h4>
             <ul className="space-y-3 text-sm">
               <li>
                 <a href="tel:+381628950411" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
@@ -55,8 +57,8 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-border pt-6 text-center">
-          <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} DobroDomRS. Sva prava zadržana. Beograd, Srbija.
+          <p className="text-sm text-muted-foreground">
+            {t('footer.copyright')}
           </p>
         </div>
       </div>

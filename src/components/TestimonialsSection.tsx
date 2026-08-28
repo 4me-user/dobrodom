@@ -1,5 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import { Quote, ChevronLeft, ChevronRight, Star } from "lucide-react";
 
 const testimonials = [
@@ -31,6 +32,7 @@ const testimonials = [
 ];
 
 const TestimonialsSection = () => {
+  const { t } = useTranslation();
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [current, setCurrent] = useState(0);
@@ -56,7 +58,7 @@ const TestimonialsSection = () => {
         >
           <div className="divider-accent mx-auto mb-4" />
           <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-4">
-            Šta Klijenti <span className="text-gradient">Kažu</span>
+            {t('testimonials.title')} <span className="text-gradient">{t('testimonials.titleHighlight')}</span>
           </h2>
         </motion.div>
 
@@ -86,7 +88,10 @@ const TestimonialsSection = () => {
 
           {/* Navigation */}
           <div className="flex items-center justify-center gap-4 mt-8">
-            <button onClick={prev} className="w-10 h-10 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors">
+            <button
+              onClick={prev}
+              className="w-10 h-10 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+            >
               <ChevronLeft size={18} />
             </button>
             <div className="flex gap-2">
@@ -100,7 +105,10 @@ const TestimonialsSection = () => {
                 />
               ))}
             </div>
-            <button onClick={next} className="w-10 h-10 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors">
+            <button
+              onClick={next}
+              className="w-10 h-10 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+            >
               <ChevronRight size={18} />
             </button>
           </div>

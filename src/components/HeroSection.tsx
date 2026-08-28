@@ -1,13 +1,16 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
+  const { t } = useTranslation();
+
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-start overflow-hidden">
       {/* Background image */}
       <div className="absolute inset-0">
-        <img src={heroBg} alt="Renoviranje prostora" className="w-full h-full object-cover" />
+        <img src={heroBg} alt="Renovation" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/30" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
       </div>
@@ -27,20 +30,18 @@ const HeroSection = () => {
             className="h-1 bg-primary mb-8"
           />
           <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-foreground">
-            Pretvaramo prostore u mesta u kojima{" "}
-            <span className="text-gradient">želite da živite</span>
+            {t('hero.title')}{" "}
+            <span className="text-gradient">{t('hero.titleHighlight')}</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-xl leading-relaxed">
-            Kompletna usluga na jednom mestu: projektovanje, rušenje i zidanje,
-            vodovod i elektrika, keramika i parket, gletovanje i moleraj. Radimo
-            po sistemu ključ u ruke uz poštovanje rokova i garanciju na izvedene radove.
+            {t('hero.subtitle')}
           </p>
           <div className="flex flex-wrap gap-4">
             <a href="#kontakt" className="btn-primary">
-              Započnimo Projekat
+              {t('hero.cta1')}
             </a>
             <a href="#radovi" className="btn-outline">
-              Naši Radovi
+              {t('hero.cta2')}
             </a>
           </div>
         </motion.div>
@@ -53,7 +54,7 @@ const HeroSection = () => {
         transition={{ delay: 1.5 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
-        <span className="font-heading text-xs tracking-[0.3em] uppercase text-muted-foreground">Skroluj</span>
+        <span className="font-heading text-xs tracking-[0.3em] uppercase text-muted-foreground">{t('hero.scroll')}</span>
         <ChevronDown className="text-primary animate-scroll-hint" size={20} />
       </motion.div>
 

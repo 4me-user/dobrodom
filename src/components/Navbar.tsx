@@ -1,24 +1,31 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone } from "lucide-react";
-
-const navItems = [
-  { label: "Početna", href: "#hero" },
-  { label: "Usluge", href: "#usluge" },
-  { label: "O nama", href: "#o-nama" },
-  { label: "Radovi", href: "#radovi" },
-  { label: "Kontakt", href: "#kontakt" },
-];
+import { Menu, X, Phone, Globe } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const Navbar = () => {
+  const { t, i18n } = useTranslation();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  const navItems = [
+    { label: t('nav.home'), href: "#hero" },
+    { label: t('nav.services'), href: "#usluge" },
+    { label: t('nav.about'), href: "#o-nama" },
+    { label: t('nav.gallery'), href: "#radovi" },
+    { label: t('nav.contact'), href: "#kontakt" },
+  ];
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const changeLanguage = (lang: string) => {
+    i18n.changeLanguage(lang);
+    setMobileOpen(false);
+  };
 
   return (
     <motion.nav
@@ -49,8 +56,25 @@ const Navbar = () => {
           ))}
         </div>
 
-        {/* Phone + Mobile toggle */}
+        {/* Language switcher + Phone + Mobile toggle */}
         <div className="flex items-center gap-4">
+          {/* Language Switcher */}
+          <div className="hidden sm:flex items-center gap-2 bg-secondary/50 rounded-lg p-1">
+            {["en", "ru", "sr"].map((lang) => (
+              <button
+                key={lang}
+                onClick={() => changeLanguage(lang)}
+                className={`px-2 py-1 text-xs font-medium rounded transition-colors ${
+                  i18n.language === lang
+                    ? "bg-primary text-primary-foreground"
+                    : "text-muted-foreground hover:text-primary"
+                }`}
+              >
+                {lang.toUpperCase()}
+              </button>
+            ))}
+          </div>
+
           <a href="tel:+381628950411" className="hidden sm:flex items-center gap-2 text-primary font-heading font-semibold text-sm">
             <Phone size={16} />
             +381 62 895 04 11
@@ -84,6 +108,21 @@ const Navbar = () => {
                   {item.label}
                 </a>
               ))}
+              <div className="flex gap-2 border-t border-border pt-4 mt-2">
+                {["en", "ru", "sr"].map((lang) => (
+                  <button
+                    key={lang}
+                    onClick={() => changeLanguage(lang)}
+                    className={`flex-1 px-2 py-2 text-xs font-medium rounded transition-colors ${
+                      i18n.language === lang
+                        ? "bg-primary text-primary-foreground"
+                        : "bg-secondary text-muted-foreground hover:text-primary"
+                    }`}
+                  >
+                    {lang.toUpperCase()}
+                  </button>
+                ))}
+              </div>
               <a href="tel:+381628950411" className="flex items-center gap-2 text-primary font-heading font-semibold text-sm mt-2">
                 <Phone size={16} />
                 +381 62 895 04 11
