@@ -8,14 +8,19 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
 
+    # 1. Добавляем обязательные права на запись, чтобы деплой не падал
+    permissions:
+      contents: write
+
     steps:
+      # 2. Обновляем экшены до v5, чтобы они не ругались на старую Node.js
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '20' # Здесь версию вашего проекта можно пока оставить '20'
 
       - name: Delete package-lock.json
         run: rm -f package-lock.json
