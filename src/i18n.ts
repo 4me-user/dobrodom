@@ -15,7 +15,15 @@ const resources = {
       tiling: "Укладка плитки",
       from: "от",
       days: "дней",
-      underKey: "под ключ"
+      underKey: "под ключ",
+      // Добавляем недостающие ключи для навигации:
+      nav: {
+        home: "Главная",
+        services: "Услуги",
+        about: "О нас",
+        gallery: "Галерея",
+        contact: "Контакты"
+      }
     }
   },
   sr: {
@@ -31,7 +39,15 @@ const resources = {
       tiling: "Postavljanje keramike",
       from: "od",
       days: "dana",
-      underKey: "ključ u ruke"
+      underKey: "ključ u ruke",
+      // Добавляем недостающие ключи для навигации:
+      nav: {
+        home: "Početna",
+        services: "Usluge",
+        about: "O nama",
+        gallery: "Galerija",
+        contact: "Kontakt"
+      }
     }
   },
   en: {
@@ -47,7 +63,15 @@ const resources = {
       tiling: "Tiling / Ceramic work",
       from: "from",
       days: "days",
-      underKey: "turnkey"
+      underKey: "turnkey",
+      // Добавляем недостающие ключи для навигации:
+      nav: {
+        home: "Home",
+        services: "Services",
+        about: "About Us",
+        gallery: "Gallery",
+        contact: "Contact"
+      }
     }
   }
 };
