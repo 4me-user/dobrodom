@@ -1,150 +1,28 @@
-@import url('https://googleapis.com');
+import React from 'react';
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import ServicesSection from "@/components/ServicesSection";
+import AboutSection from "@/components/AboutSection";
+import ProcessSection from "@/components/ProcessSection";
+import GallerySection from "@/components/GallerySection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <HeroSection />
+      <ServicesSection />
+      <AboutSection />
+      <ProcessSection />
+      <GallerySection />
+      <TestimonialsSection />
+      <ContactSection />
+      <Footer />
+    </div>
+  );
+};
 
-@layer base {
-  :root {
-    --background: 220 20% 10%;
-    --foreground: 0 0% 95%;
-
-    --card: 220 18% 14%;
-    --card-foreground: 0 0% 95%;
-
-    --popover: 220 18% 14%;
-    --popover-foreground: 0 0% 95%;
-
-    --primary: 30 100% 50%;
-    --primary-foreground: 220 20% 10%;
-
-    --secondary: 220 15% 18%;
-    --secondary-foreground: 0 0% 90%;
-
-    --muted: 220 15% 20%;
-    --muted-foreground: 220 10% 60%;
-
-    --accent: 30 100% 50%;
-    --accent-foreground: 220 20% 10%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 220 15% 22%;
-    --input: 220 15% 22%;
-    --ring: 30 100% 50%;
-
-    --radius: 0.5rem;
-
-    --font-heading: 'Montserrat', sans-serif;
-    --font-body: 'Open Sans', sans-serif;
-
-    --gradient-primary: linear-gradient(135deg, hsl(30 100% 50%), hsl(35 100% 60%));
-    --gradient-dark: linear-gradient(180deg, hsl(220 20% 8%), hsl(220 20% 12%));
-    --shadow-glow: 0 0 30px hsl(30 100% 50% / 0.3);
-    --shadow-card: 0 10px 40px hsl(0 0% 0% / 0.3);
-
-    --sidebar-background: 220 18% 12%;
-    --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 30 100% 50%;
-    --sidebar-primary-foreground: 220 20% 10%;
-    --sidebar-accent: 220 15% 18%;
-    --sidebar-accent-foreground: 0 0% 95%;
-    --sidebar-border: 220 15% 22%;
-    --sidebar-ring: 30 100% 50%;
-  }
-}
-
-@layer base {
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-    font-family: var(--font-body);
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
-  }
-}
-
-@layer components {
-  .section-padding {
-    @apply px-4 py-20 md:px-8 lg:px-16 lg:py-28;
-  }
-
-  .container-narrow {
-    @apply max-w-7xl mx-auto;
-  }
-
-  .text-gradient {
-    background: var(--gradient-primary);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .card-hover {
-    @apply transition-all duration-500 hover:scale-[1.02];
-    &:hover {
-      box-shadow: var(--shadow-glow);
-    }
-  }
-
-  .btn-primary {
-    @apply inline-flex items-center justify-center px-8 py-4 font-heading font-bold text-sm tracking-wider uppercase transition-all duration-300;
-    background: var(--gradient-primary);
-    color: hsl(var(--primary-foreground));
-    &:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-glow);
-    }
-  }
-
-  .btn-outline {
-    @apply inline-flex items-center justify-center px-8 py-4 font-heading font-bold text-sm tracking-wider uppercase border-2 transition-all duration-300;
-    border-color: hsl(var(--primary));
-    color: hsl(var(--primary));
-    &:hover {
-      background: hsl(var(--primary));
-      color: hsl(var(--primary-foreground));
-      transform: translateY(-2px);
-    }
-  }
-
-  .divider-accent {
-    @apply w-16 h-1 rounded-full;
-    background: var(--gradient-primary);
-  }
-}
-
-@layer utilities {
-  .font-heading {
-    font-family: var(--font-heading);
-  }
-  .font-body {
-    font-family: var(--font-body);
-  }
-}
-
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: hsl(var(--background));
-}
-::-webkit-scrollbar-thumb {
-  background: hsl(var(--muted));
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: hsl(var(--primary));
-}
+export default Index;
