@@ -1,9 +1,13 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
+import ruTranslation from './locales/ru/translation.json';
+import srTranslation from './locales/sr/translation.json';
+import enTranslation from './locales/en/translation.json';
 
 const resources = {
   ru: {
     translation: {
+      ...ruTranslation,
       title: "Ремонт квартир в Белграде",
       subtitle: "Качество, сроки, надежность",
       service: "Услуга",
@@ -16,18 +20,11 @@ const resources = {
       from: "от",
       days: "дней",
       underKey: "под ключ",
-      // Добавляем недостающие ключи для навигации:
-      nav: {
-        home: "Главная",
-        services: "Услуги",
-        about: "О нас",
-        gallery: "Галерея",
-        contact: "Контакты"
-      }
     }
   },
   sr: {
     translation: {
+      ...srTranslation,
       title: "Renoviranje stanova Beograd",
       subtitle: "Kvalitet, rokovi, pouzdanost",
       service: "Usluga",
@@ -40,18 +37,11 @@ const resources = {
       from: "od",
       days: "dana",
       underKey: "ključ u ruke",
-      // Добавляем недостающие ключи для навигации:
-      nav: {
-        home: "Početna",
-        services: "Usluge",
-        about: "O nama",
-        gallery: "Galerija",
-        contact: "Kontakt"
-      }
     }
   },
   en: {
     translation: {
+      ...enTranslation,
       title: "Apartment Renovation Belgrade",
       subtitle: "Quality, deadlines, reliability",
       service: "Service",
@@ -64,14 +54,6 @@ const resources = {
       from: "from",
       days: "days",
       underKey: "turnkey",
-      // Добавляем недостающие ключи для навигации:
-      nav: {
-        home: "Home",
-        services: "Services",
-        about: "About Us",
-        gallery: "Gallery",
-        contact: "Contact"
-      }
     }
   }
 };
@@ -80,7 +62,7 @@ i18n
   .use(initReactI18next)
   .init({
     resources,
-    lng: 'ru', // язык по умолчанию
+    lng: 'ru',
     fallbackLng: 'en',
     interpolation: {
       escapeValue: false
