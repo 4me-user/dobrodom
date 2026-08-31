@@ -1,133 +1,133 @@
 {
   "nav": {
-    "home": "Почетна",
-    "services": "Услуге",
-    "about": "О нама",
-    "gallery": "Галерија",
-    "contact": "Контакт"
+    "home": "Početna",
+    "services": "Usluge",
+    "about": "O nama",
+    "gallery": "Galerija",
+    "contact": "Kontakt"
   },
   "hero": {
-    "title": "Претварамо просторе у места у којима",
-    "titleHighlight": "желите да живите",
-    "subtitle": "Комплетна услуга на једном месту: пројектовање, рушење и зидање, водовод и електрика, керамика и паркет, глетовање и молерај. Радимо по систему кључ у руке уз поштовање рокова и гарантију на изведене радове.",
-    "cta1": "Започнимо пројекат",
-    "cta2": "Наши радови",
-    "scroll": "Скролуј"
+    "title": "Pretvaramo prostore u mesta u kojima",
+    "titleHighlight": "želite da živite",
+    "subtitle": "Kompletna usluga na jednom mestu: projektovanje, rušenje i zidanje, vodovod i elektrika, keramika i parket, gletovanje i moleraj. Radimo po sistemu ključ u ruke uz poštovanje rokova i garanciju na izvedene radove.",
+    "cta1": "Započnimo projekat",
+    "cta2": "Naši radovi",
+    "scroll": "Skroluj"
   },
   "services": {
-    "title": "Наше ključne",
-    "titleHighlight": "услуге",
-    "subtitle": "Специјализовани смо за комплетне адаптације станова, купатила, кухиња и локала. Сваки пројекат водимо од идеје до усељења.",
+    "title": "Naše ključne",
+    "titleHighlight": "usluge",
+    "subtitle": "Specijalizovani smo za kompletne adaptacije stanova, kupatila, kuhinja i lokala. Svaki projekat vodimo od ideje do useljenja.",
     "service1": {
-      "title": "Купатила и кухиње",
-      "description": "Замена инсталација, хидроизолација, постављање керамике и санитарија уз прецизну завршну обраду. Комплетна реконструкција од подлоге до последњег детаља.",
-      "details": ["Хидроизолација", "Керамичарски радови", "Замена инсталација", "Монтажа санитарија"]
+      "title": "Kupatila i kuhinje",
+      "description": "Zamena instalacija, hidroizolacija, postavljanje keramike i sanitarija uz preciznu završnu obradu. Kompletna rekonstrukcija od podloge do poslednjeg detalja.",
+      "details": ["Hidroizolacija", "Keramičarski radovi", "Zamena instalacija", "Montaža sanitarija"]
     },
     "service2": {
-      "title": "Адаптација кључ у руке",
-      "description": "Пројекат, рушење, зидање, инсталације, керамика, подови и завршни радови у једној организацији. Од идеје до усељења.",
-      "details": ["Пројектовање", "Рушење и зидање", "Све инсталације", "Завршни радови"]
+      "title": "Adaptacija ključ u ruke",
+      "description": "Projekat, rušenje, zidanje, instalacije, keramika, podovi i završni radovi u jednoj organizaciji. Od ideje do useljenja.",
+      "details": ["Projektovanje", "Rušenje i zidanje", "Sve instalacije", "Završni radovi"]
     },
     "service3": {
-      "title": "Електрика и водовод",
-      "description": "Потпуна реконструкција разводних кутија, осигурача, расвете и водовода уз тестирање и гарантију на изведене радове.",
-      "details": ["Електричне инсталације", "Водоводне инсталације", "Грејање", "Тестирање система"]
+      "title": "Elektrika i vodovod",
+      "description": "Potpuna rekonstrukcija razvodnih kutija, osigurača, rasvete i vodovoda uz testiranje i garanciju na izvedene radove.",
+      "details": ["Električne instalacije", "Vodovodne instalacije", "Grejanje", "Testiranje sistema"]
     },
     "service4": {
-      "title": "Завршни радови",
-      "description": "Прецизно постављање подова и плочица, припрема зидова, глетовање и бојење без нереда и прашине. Декоративне технике по желји.",
-      "details": ["Глетовање и молерај", "Постављање паркета", "Декоративне технике", "Професионално чишћење"]
+      "title": "Završni radovi",
+      "description": "Precizno postavljanje podova i pločica, priprema zidova, gletovanje i bojenje bez nereda i prašine. Dekorativne tehnike po želji.",
+      "details": ["Gletovanje i moleraj", "Postavljanje parketa", "Dekorativne tehnike", "Profesionalno čišćenje"]
     }
   },
   "about": {
-    "title": "Адаптирамо просторе.",
-    "titleHighlight": "Подижемо вредност",
-    "titleHighlight2": "живота и некретнине.",
-    "subtitle": "DobroDom је настао из идеје да се радови изведу квалитетно, чисто и на време. Сваку адаптацију третирамо као да радимо у сопственом дому. Препоруке клијената су нам најважније.",
+    "title": "Adaptiramo prostore.",
+    "titleHighlight": "Podižemo vrednost",
+    "titleHighlight2": "života i nekretnine.",
+    "subtitle": "DobroDom je nastao iz ideje da se radovi izvedu kvalitetno, čisto i na vreme. Svaku adaptaciju tretiramo kao da radimo u sopstvenom domu. Preporuke klijenata su nam najvažnije.",
     "stats": {
-      "stat1": "Завршених пројеката",
-      "stat2": "Срећних клијената",
-      "stat3": "Година искуства",
-      "stat4": "Активних тимова"
+      "stat1": "Završenih projekata",
+      "stat2": "Srećnih klijenata",
+      "stat3": "Godina iskustva",
+      "stat4": "Aktivnih timova"
     },
     "features": {
-      "feature1": "Гарантија и квалитет",
-      "feature1Text": "Гарантија на радове и уграђени материјал. Радимо само са провереним добављачима и користимо висококвалитетне материјале.",
-      "feature2": "План и рокови",
-      "feature2Text": "Детаљан план фаза и реалан рок завршетка. Недељни извештаји и фото-документација тока радова.",
-      "feature3": "Чист рад",
-      "feature3Text": "Заштита стана пре почетка, одвоз шута и завршно професионално чишћење простора после радова.",
-      "feature4": "Тим професионалаца",
-      "feature4Text": "Окупили смо тим мајстора и инжењера са дугогодишњим искуством како бисмо понудили поуздан процес и јасан резултат."
+      "feature1": "Garancija i kvalitet",
+      "feature1Text": "Garancija na radove i ugrađeni materijal. Radimo samo sa proverenim dobavljačima i koristimo visokokvalitetne materijale.",
+      "feature2": "Plan i rokovi",
+      "feature2Text": "Detaljan plan faza i realan rok završetka. Nedeljni izveštaji i foto-dokumentacija toka radova.",
+      "feature3": "Čist rad",
+      "feature3Text": "Zaštita stana pre početka, odvoz šuta i završno profesionalno čišćenje prostora posle radova.",
+      "feature4": "Tim profesionalaca",
+      "feature4Text": "Okupili smo tim majstora i inženjera sa dugogodišnjim iskustvom kako bismo ponudili pouzdan proces i jasan rezultat."
     }
   },
   "process": {
-    "title": "Како",
-    "titleHighlight": "радимо",
-    "subtitle": "Прозрачне понуде, уговорени рокови, стална комуникација и уредно градилиште.",
+    "title": "Kako",
+    "titleHighlight": "radimo",
+    "subtitle": "Prozirne ponude, ugovoreni rokovi, stalna komunikacija i uredno gradilište.",
     "step1": {
       "number": "01",
-      "title": "Консултација",
-      "description": "Долазак на терен, снимање простора и разговор о вашим желјама. Бесплатна процена и саветовање."
+      "title": "Konsultacija",
+      "description": "Dolazak na teren, snimanje prostora i razgovor o vašim željama. Besplatna procena i savetovanje."
     },
     "step2": {
       "number": "02",
-      "title": "Понуда и план",
-      "description": "Детаљна понуда са јасним ценама, план радова по фазама и реалан рок завршетка. Без скривених трошкова."
+      "title": "Ponuda i plan",
+      "description": "Detaljna ponuda sa jasnim cenama, plan radova po fazama i realan rok završetka. Bez skrivenih troškova."
     },
     "step3": {
       "number": "03",
-      "title": "Извођење радова",
-      "description": "Професионални мајстори изводе радове по плану. Недељни извештаји и фото-документација. Заштита простора."
+      "title": "Izvođenje radova",
+      "description": "Profesionalni majstori izvode radove po planu. Nedeljni izveštaji i foto-dokumentacija. Zaštita prostora."
     },
     "step4": {
       "number": "04",
-      "title": "Предаја кључева",
-      "description": "Завршно чишћење, тестирање свих инсталација и предаја реновираног простора. Гарантија на изведене радове."
+      "title": "Predaja ključeva",
+      "description": "Završno čišćenje, testiranje svih instalacija i predaja renoviranog prostora. Garancija na izvedene radove."
     }
   },
   "gallery": {
-    "title": "Наши",
-    "titleHighlight": "радови",
-    "subtitle": "Погледајте примере наших завршених пројеката — од комплетних адаптација станова до реновирања купатила и кухиња."
+    "title": "Naši",
+    "titleHighlight": "radovi",
+    "subtitle": "Pogledajte primere naših završenih projekata — od kompletnih adaptacija stanova do renoviranja kupatila i kuhinja."
   },
   "testimonials": {
-    "title": "Шта клијенти",
-    "titleHighlight": "кажу"
+    "title": "Šta klijenti",
+    "titleHighlight": "kažu"
   },
   "contact": {
-    "title": "Најбржи пут до",
-    "titleHighlight": "понуде",
-    "subtitle": "Пошаљите нам опис радова или скицу простора. Одговарамо одмах.",
-    "contactInfo": "Контактирајте нас",
-    "phone": "Телефон",
-    "email": "Имејл",
+    "title": "Najbrži put do",
+    "titleHighlight": "ponude",
+    "subtitle": "Pošaljite nam opis radova ili skicu prostora. Odgovaramo odmah.",
+    "contactInfo": "Kontaktirajte nas",
+    "phone": "Telefon",
+    "email": "Imejl",
     "whatsapp": "WhatsApp",
     "telegram": "Telegram",
-    "benefits": "Шта добијате:",
-    "benefit1": "Бесплатну процену на терену",
-    "benefit2": "Детаљну понуду у року од 24h",
-    "benefit3": "Прозрачне цене без скривених трошкова",
-    "benefit4": "Гарантију на све изведене радове",
-    "benefit5": "Поштовање уговорених рокова",
+    "benefits": "Šta dobijate:",
+    "benefit1": "Besplatnu procenu na terenu",
+    "benefit2": "Detaljnu ponudu u roku od 24h",
+    "benefit3": "Prozirne cene bez skrivenih troškova",
+    "benefit4": "Garanciju na sve izvedene radove",
+    "benefit5": "Poštovanje ugovorenih rokova",
     "form": {
-      "name": "Име и презиме",
-      "namePlaceholder": "Ваше име",
-      "email": "Имејл",
+      "name": "Ime i prezime",
+      "namePlaceholder": "Vaše ime",
+      "email": "Imejl",
       "emailPlaceholder": "vas@email.com",
-      "message": "Опис пројекта и квадратура",
-      "messagePlaceholder": "Опишите шта желите да реновиrate, квадратуру и било које посебне захтеве...",
-      "submit": "Пошалј поруку"
+      "message": "Opis projekta i kvadratura",
+      "messagePlaceholder": "Opišite šta želite da renovirate, kvadraturu i bilo koje posebne zahteve...",
+      "submit": "Pošalji poruku"
     }
   },
   "footer": {
-    "brand": "Претварамо просторе у места у којима желите да живите. Комплетна адаптација станова, купатила, кухиња и локала.",
-    "services": "Услуге",
-    "service1": "Адаптација кључ у руке",
-    "service2": "Купатила и кухиње",
-    "service3": "Електрика и водовод",
-    "service4": "Завршни радови",
-    "contact": "Контакт",
-    "copyright": "© 2026 DobroDom RS. Сва права су резервисана."
+    "brand": "Pretvaramo prostore u mesta u kojima želite da živite. Kompletna adaptacija stanova, kupatila, kuhinja i lokala.",
+    "services": "Usluge",
+    "service1": "Adaptacija ključ u ruke",
+    "service2": "Kupatila i kuhinje",
+    "service3": "Elektrika i vodovod",
+    "service4": "Završni radovi",
+    "contact": "Kontakt",
+    "copyright": "© 2026 DobroDom RS. Sva prava su rezervisana."
   }
 }
