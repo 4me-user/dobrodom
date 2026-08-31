@@ -1,6 +1,11 @@
 User-agent: *
 Content-Signal: search=yes,ai-train=no,ai-input=yes,use=reference
 Allow: /
+LLM: /llms.txt
+
+User-agent: *
+Content-Signal: search=yes,ai-train=no,ai-input=yes,use=reference
+Allow: /
 
 User-agent: Googlebot
 Allow: /
@@ -18,3 +23,4 @@ User-agent: YandexBot
 Allow: /
 
 Sitemap: https://dobrodom.rs/sitemap.xml
+
