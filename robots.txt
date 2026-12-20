@@ -1,10 +1,4 @@
 User-agent: *
-Content-Signal: search=yes,ai-train=no,ai-input=yes,use=reference
-Allow: /
-LLM: /llms.txt
-
-User-agent: *
-Content-Signal: search=yes,ai-train=no,ai-input=yes,use=reference
 Allow: /
 
 User-agent: Googlebot
@@ -13,14 +7,23 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: YandexBot
+Allow: /
+
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-User-agent: YandexBot
+User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://dobrodom.rs/sitemap.xml
+User-agent: ClaudeBot
+Allow: /
 
+LLM: https://dobrodom.rs/llms.txt
+Sitemap: https://dobrodom.rs/sitemap.xml
